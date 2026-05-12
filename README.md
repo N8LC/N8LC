@@ -6,7 +6,4 @@
   </p>
 </div>
 
-<!-- Laungages I know -->
-## Stats
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=n8lc&layout=compact)](https://github.com/n8lc/github-readme-stats)
 
